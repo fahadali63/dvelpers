@@ -3,7 +3,7 @@
 @font-face {
   font-family: "auxin-front-2";
   src:url("fonts/auxin-front-2.eot");
-  src:url("fonts/auxin-front-2.eot?#iefix") format("embedded-opentype"),
+  src:url("fonts/auxin-front-2.eot#iefix") format("embedded-opentype"),
     url("fonts/auxin-front-2.woff") format("woff"),
     url("fonts/auxin-front-2.ttf") format("truetype"),
     url("fonts/auxin-front-2.svg#auxin-front-2") format("svg");

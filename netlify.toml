@@ -1,3 +1,3 @@
 [build]
   publish = "."
-  command = "grep -rl __GOOGLE_MAPS_API_KEY__ wp-content | xargs -r sed -i \"s/__GOOGLE_MAPS_API_KEY__/${GOOGLE_MAPS_API_KEY}/g\""
+  command = "grep -rl __GOOGLE_MAPS_API_KEY__ wp-content | xargs -r sed -i \"s/__GOOGLE_MAPS_API_KEY__/${GOOGLE_MAPS_API_KEY:-}/g\" || true"
